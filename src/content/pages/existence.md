@@ -12,7 +12,7 @@ questions:
 
 ## Who am I?
 
-<div class="profile-prompts" aria-label="A few things about me">
+<div class="profile-prompts profile-prompts-about" aria-label="A few things about me">
   <section class="profile-prompt truth-lie-card" data-two-truths data-lie-answer="2">
     <span class="prompt-label">TWO TRUTHS AND A LIE</span>
     <p class="truth-lie-instruction">Which statement do you think is the lie?</p>

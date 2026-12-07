@@ -773,6 +773,20 @@ html[data-nav='open'] .scrim {
   margin-block: 1.35rem 2rem;
 }
 
+.profile-prompts-about > .profile-prompt-wide {
+  grid-column: auto;
+}
+
+.profile-prompts-about > :nth-child(3) {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.profile-prompts-about > :nth-child(4) {
+  grid-column: 1;
+  grid-row: 2;
+}
+
 .profile-prompt {
   min-height: 9.5rem;
   padding: clamp(1rem, 2.5vw, 1.4rem);
@@ -933,6 +947,12 @@ html[data-nav='open'] .scrim {
 
   .profile-prompt {
     min-height: 0;
+  }
+
+  .profile-prompts-about > :nth-child(3),
+  .profile-prompts-about > :nth-child(4) {
+    grid-column: 1;
+    grid-row: auto;
   }
 
   .profile-fact {
@@ -1760,12 +1780,13 @@ body {
   object-position: 50% 32%;
   transform: scale(1.06);
   transform-origin: 50% 32%;
+  filter: blur(0.35px) contrast(1.08);
   mix-blend-mode: multiply;
   opacity: 0.82;
 }
 
 :root[data-theme='dark'] .banner-artwork-image {
-  filter: invert(1);
+  filter: invert(1) blur(0.35px) contrast(1.08);
   mix-blend-mode: lighten;
   opacity: 0.72;
 }

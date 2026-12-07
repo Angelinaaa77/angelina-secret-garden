@@ -14,7 +14,7 @@ const { page } = Astro.props as { page: Page };
 const { Content } = await render(page);
 const { banner, bannerAlt, questions, title, updated, draft, description } = page.data;
 ---
-<BaseLayout title={title} description={description} hasBanner={Boolean(banner)}>
+<BaseLayout title={title} description={description} hasBanner={Boolean(banner)} wide>
   {banner && <Banner slot="banner" src={banner} alt={bannerAlt} />}
 
   {draft && <DraftNotice />}
