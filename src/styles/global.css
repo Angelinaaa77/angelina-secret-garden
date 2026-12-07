@@ -173,6 +173,10 @@ html[data-nav='open'] .sidebar {
   letter-spacing: 0.01em;
 }
 
+.side-subtitle > span {
+  display: block;
+}
+
 .side-nav {
   font-size: 1.125rem;
 }
