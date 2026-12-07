@@ -10,9 +10,10 @@ interface Props {
   description?: string;
   /** Accepted for compatibility; the banner now sits in the content column. */
   hasBanner?: boolean;
+  wide?: boolean;
 }
 
-const { title, description = SITE_DESCRIPTION, hasBanner = false } = Astro.props;
+const { title, description = SITE_DESCRIPTION, hasBanner = false, wide = false } = Astro.props;
 const pageTitle = title ? `${title} · ${SITE_TITLE}` : SITE_TITLE;
 const canonical = new URL(withBase(Astro.url.pathname), Astro.site ?? Astro.url);
 ---
@@ -77,7 +78,7 @@ const canonical = new URL(withBase(Astro.url.pathname), Astro.site ?? Astro.url)
     </div>
     <Sidebar />
 
-    <div class:list={['content', hasBanner && 'has-banner']}>
+    <div class:list={['content', hasBanner && 'has-banner', wide && 'wide']}>
       <slot name="banner" />
 
       <div class="wrap">

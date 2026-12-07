@@ -1075,6 +1075,10 @@ html[data-nav='open'] .scrim {
   margin-top: 2.5rem;
 }
 
+#machine-learning + .recruiter-resources {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 .recruiter-resource {
   min-height: 12rem;
   padding: 1.2rem 1.1rem;
@@ -1104,8 +1108,15 @@ html[data-nav='open'] .scrim {
   line-height: 1.5;
 }
 
+@media (max-width: 64rem) {
+  #machine-learning + .recruiter-resources {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 42rem) {
-  .recruiter-resources {
+  .recruiter-resources,
+  #machine-learning + .recruiter-resources {
     grid-template-columns: 1fr;
   }
 }
@@ -1887,6 +1898,15 @@ body {
 @media (min-width: 64rem) {
   .wrap {
     max-width: min(94vw, 78rem);
+  }
+
+  .content.wide .wrap {
+    max-width: none;
+    padding-inline: clamp(1.25rem, 3vw, 3rem);
+  }
+
+  .content.wide .prose {
+    max-width: none;
   }
 
   .prose > :where(p, h2, h3, h4, ul, ol, blockquote, .footnotes, .traits) {

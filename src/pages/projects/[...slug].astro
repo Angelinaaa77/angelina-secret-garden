@@ -13,7 +13,7 @@ const { Content } = await render(page);
 const { title, updated, draft, description } = page.data;
 ---
 
-<BaseLayout title={title} description={description}>
+<BaseLayout title={title} description={description} wide>
   {draft && <DraftNotice />}
 
   <article>
