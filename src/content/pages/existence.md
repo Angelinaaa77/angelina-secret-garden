@@ -1,9 +1,9 @@
 ---
 title: 'Existence'
 description: 'Who am I? Where do I come from? Where am I going?'
-updated: 2026-09-06
-banner: '/images/signature-03.png'
-bannerAlt: 'Angelina Huang’s third handwritten signature'
+updated: 2026-12-06
+banner: '/images/existence-artwork.png'
+bannerAlt: 'Black ink drawings of philosophical and mathematical scenes, signed by Angelina Huang'
 questions:
   - 'Who am I?'
   - 'Where do I come from?'

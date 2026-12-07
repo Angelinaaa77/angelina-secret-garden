@@ -9,12 +9,6 @@ interface Props {
 const { src, alt = '' } = Astro.props;
 const imageSrc = withBase(src);
 ---
-<figure class="banner banner-signature">
-  <span
-    class="banner-signature-art"
-    role="img"
-    aria-label={alt}
-    style={`--banner-signature: url("${imageSrc}")`}
-  />
-  <figcaption class="hero-caption">Angelina Huang <span>/</span> Signature</figcaption>
+<figure class="banner banner-artwork">
+  <img class="banner-artwork-image" src={imageSrc} alt={alt} />
 </figure>
