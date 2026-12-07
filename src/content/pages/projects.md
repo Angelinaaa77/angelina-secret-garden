@@ -54,7 +54,7 @@ How do you tell a useful signal from a convincing result? These projects approac
     <p class="resource-index">Group project</p>
     <h3>Joint Motion Forecasting</h3>
     <p>A completed group project that predicts future human motion from AMASS sequences. The pipeline processes 22 SMPL joints at 30 frames per second and includes a trained siMLPe forecaster.</p>
-    <p><a href="https://jointcast-live-demo.vercel.app">Explore the full demo</a></p>
+    <p><a class="demo-key" href="https://jointcast-live-demo.vercel.app" aria-label="Open the Joint Motion Forecasting live demo">DEMO <span aria-hidden="true">↗</span></a></p>
     <p><a href="https://github.com/mahima129/mahima-bac-group">View the public repository</a></p>
   </article>
 </div>
