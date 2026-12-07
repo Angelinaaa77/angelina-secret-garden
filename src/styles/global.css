@@ -1107,6 +1107,17 @@ html[data-nav='open'] .scrim {
   font-weight: 600;
 }
 
+.epistemology-shelf-title::after {
+  content: ' \2192';
+  color: var(--fg-faint);
+  font-weight: 400;
+  transition: color 140ms ease;
+}
+
+.epistemology-shelf:hover .epistemology-shelf-title::after {
+  color: var(--fg);
+}
+
 .epistemology-shelf-desc {
   display: block;
   margin-top: 0.35rem;
