@@ -1,10 +1,10 @@
 ---
 title: 'Projects'
-description: 'Selected work by Angelina Huang in quantitative finance, machine learning, and research prototypes.'
-updated: 2026-11-21
+description: 'Selected work by Angelina Huang in quantitative finance, machine learning, motion forecasting, and research prototypes.'
+updated: 2026-12-06
 ---
 
-How do you tell a useful signal from a convincing result? These projects approach that question through market models, controlled learning experiments, and corporate disclosures.
+How do you tell a useful signal from a convincing result? These projects approach that question through market models, motion forecasting, controlled learning experiments, and corporate disclosures.
 
 ## Quant & Markets
 
@@ -49,6 +49,18 @@ How do you tell a useful signal from a convincing result? These projects approac
     <h3>Q-learning in Othello</h3>
     <p>Implemented the learning updates for a self-play agent in Python. The study compares tabular learning on smaller boards with linear value approximation on the full 8×8 board.</p>
     <p><a href="https://github.com/Angelinaaa77/Q-Learning-Othello#readme">See the self-play experiments</a></p>
+  </article>
+</div>
+
+## Motion Forecasting
+
+<div class="recruiter-resources">
+  <article class="recruiter-resource">
+    <p class="resource-index">Group project</p>
+    <h3>Joint Motion Forecasting</h3>
+    <p>A completed group project that predicts future human motion from AMASS sequences. The pipeline processes 22 SMPL joints at 30 frames per second and includes a trained siMLPe forecaster.</p>
+    <p><a href="https://jointcast-live-demo.vercel.app">Explore the full demo</a></p>
+    <p><a href="https://github.com/mahima129/mahima-bac-group">View the public repository</a></p>
   </article>
 </div>
 
