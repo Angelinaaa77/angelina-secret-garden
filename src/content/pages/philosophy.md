@@ -35,21 +35,22 @@ MBTI is not quite accurate for me.
 
 ## Epistemology
 
-A skeptical empiricist.
-
-An enigmaphile.
-
-My strategy for living follows from this: seek gains by collecting positive accidents, maximizing exposure to good black swans.
-
-<div class="page-links">
-  <a href="./library/">
-    <span class="page-links-title">Library</span>
-    <span class="page-links-desc">Books that did structural work on me: the ones after which something I had treated as obvious turned out to be a choice.</span>
-  </a>
-  <a href="./antilibrary/">
-    <span class="page-links-title">Antilibrary</span>
-    <span class="page-links-desc">Books I have not read, kept as a map of what I do not know, to eliminate epistemic arrogance.</span>
-  </a>
+<div class="epistemology-layout">
+  <div class="epistemology-copy">
+    <p>A skeptical empiricist.</p>
+    <p>An enigmaphile.</p>
+    <p>My strategy for living follows from this: seek gains by collecting positive accidents, maximizing exposure to good black swans.</p>
+  </div>
+  <div class="epistemology-shelves">
+    <a class="epistemology-shelf" href="./library/">
+      <span class="epistemology-shelf-title">Library</span>
+      <span class="epistemology-shelf-desc">Books that did structural work on me: the ones after which something I had treated as obvious turned out to be a choice.</span>
+    </a>
+    <a class="epistemology-shelf" href="./antilibrary/">
+      <span class="epistemology-shelf-title">Anti-library</span>
+      <span class="epistemology-shelf-desc">Books I have not read, kept as a map of what I do not know, to eliminate epistemic arrogance.</span>
+    </a>
+  </div>
 </div>
 
 ## Ethics
