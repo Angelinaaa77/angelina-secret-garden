@@ -1070,13 +1070,9 @@ html[data-nav='open'] .scrim {
 
 .recruiter-resources {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.5rem;
   margin-top: 2.5rem;
-}
-
-#machine-learning + .recruiter-resources {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .recruiter-resource {
@@ -1109,14 +1105,13 @@ html[data-nav='open'] .scrim {
 }
 
 @media (max-width: 64rem) {
-  #machine-learning + .recruiter-resources {
+  .recruiter-resources {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 42rem) {
-  .recruiter-resources,
-  #machine-learning + .recruiter-resources {
+  .recruiter-resources {
     grid-template-columns: 1fr;
   }
 }
@@ -1690,8 +1685,10 @@ body {
 
 .banner {
   position: relative;
+  width: 100%;
   margin-bottom: clamp(3rem, 7vw, 6.5rem);
-  aspect-ratio: 11 / 5;
+  aspect-ratio: 27 / 10;
+  max-height: min(52vh, 30rem);
   overflow: hidden;
   border-bottom: 1px solid var(--fg);
   background-color: var(--mark-bg);
@@ -1702,7 +1699,9 @@ body {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center;
+  object-position: 50% 32%;
+  transform: scale(1.06);
+  transform-origin: 50% 32%;
 }
 
 .page-header.is-landing {
@@ -1754,8 +1753,13 @@ body {
 }
 
 .site-footer {
-  max-width: 65ch;
   margin-top: 7rem;
+}
+
+.footer-note {
+  justify-self: end;
+  max-width: 36ch;
+  text-align: right;
 }
 
 @media (min-width: 64rem) {
@@ -1900,8 +1904,8 @@ body {
   }
 
   .content.wide .wrap {
-    max-width: none;
-    padding-inline: clamp(1.25rem, 3vw, 3rem);
+    max-width: min(94vw, 78rem);
+    padding-inline: clamp(1.4rem, 6vw, 6rem);
   }
 
   .content.wide .prose {
