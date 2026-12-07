@@ -1702,6 +1702,14 @@ body {
   object-position: 50% 32%;
   transform: scale(1.06);
   transform-origin: 50% 32%;
+  mix-blend-mode: multiply;
+  opacity: 0.82;
+}
+
+:root[data-theme='dark'] .banner-artwork-image {
+  filter: invert(1);
+  mix-blend-mode: lighten;
+  opacity: 0.72;
 }
 
 .page-header.is-landing {
@@ -1758,8 +1766,14 @@ body {
 
 .footer-note {
   justify-self: end;
-  max-width: 36ch;
+  max-width: 52ch;
   text-align: right;
+}
+
+@media (min-width: 48rem) {
+  .site-footer {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 52ch);
+  }
 }
 
 @media (min-width: 64rem) {
