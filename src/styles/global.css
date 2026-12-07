@@ -1780,15 +1780,15 @@ body {
   object-position: 50% 32%;
   transform: scale(1.06);
   transform-origin: 50% 32%;
-  filter: blur(0.35px) contrast(1.08);
+  filter: contrast(1.08);
   mix-blend-mode: multiply;
   opacity: 0.82;
 }
 
 :root[data-theme='dark'] .banner-artwork-image {
-  filter: invert(1) blur(0.35px) contrast(1.08);
+  filter: invert(1) contrast(1.08);
   mix-blend-mode: lighten;
-  opacity: 0.72;
+  opacity: 0.82;
 }
 
 .page-header.is-landing {
