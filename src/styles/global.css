@@ -1824,13 +1824,13 @@ body {
 
 .footer-note {
   justify-self: end;
-  max-width: 52ch;
+  max-width: 72ch;
   text-align: right;
 }
 
 @media (min-width: 48rem) {
   .site-footer {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 52ch);
+    grid-template-columns: minmax(0, 1fr) minmax(0, min(72ch, calc(100% - 12rem)));
   }
 }
 
