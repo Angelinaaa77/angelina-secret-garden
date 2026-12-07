@@ -50,11 +50,6 @@ How do you tell a useful signal from a convincing result? These projects approac
     <p>Implemented the learning updates for a self-play agent in Python. The study compares tabular learning on smaller boards with linear value approximation on the full 8×8 board.</p>
     <p><a href="https://github.com/Angelinaaa77/Q-Learning-Othello#readme">See the self-play experiments</a></p>
   </article>
-</div>
-
-## Motion Forecasting
-
-<div class="recruiter-resources">
   <article class="recruiter-resource">
     <p class="resource-index">Group project</p>
     <h3>Joint Motion Forecasting</h3>
