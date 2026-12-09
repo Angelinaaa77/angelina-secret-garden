@@ -234,7 +234,7 @@ Quackery, magician, and priest. You cannot tell.
         <a href="https://open.spotify.com/track/3FsQd7kl4pZ7yhRiKXLFaR" target="_blank" rel="noopener noreferrer"><span class="sense-link-title">The Phantom of the Opera</span><span class="sense-link-meta">Francesco Parrino, 2022</span><span class="sense-link-desc">Bright, dramatic, and all big melody.</span></a>
       </li>
       <li>
-        <a href="https://open.spotify.com/track/137TGad6xQ3rYuy97grrdM" target="_blank" rel="noopener noreferrer"><span class="sense-link-title">Toccata</span><span class="sense-link-meta">Karine Poghosyan, 2015</span><span class="sense-link-desc">The third piece I have chosen for the ABRSM Grade 8 piano examination.</span></a>
+        <a href="https://open.spotify.com/track/137TGad6xQ3rYuy97grrdM" target="_blank" rel="noopener noreferrer"><span class="sense-link-title">Toccata</span><span class="sense-link-meta">Karine Poghosyan, 2015</span><span class="sense-link-desc">The third piece I have chosen for the ABRSM Grade 8.</span></a>
       </li>
     </ul>
   </section>
@@ -244,14 +244,14 @@ Quackery, magician, and priest. You cannot tell.
     <ul class="sense-links">
       <li>
         <span class="sense-link-title">Palo Santo 14</span><span class="sense-link-meta">Le Labo</span>
-        <span class="sense-link-desc">Burned through long lovely nights of study. Cool and woody.</span>
+        <span class="sense-link-desc">Burned through long lovely nights of study.</span>
       </li>
     </ul>
     <h4 class="sense-sub">Perfume</h4>
     <ul class="sense-links">
       <li>
         <span class="sense-link-title">Wood Sage &amp; Sea Salt</span><span class="sense-link-meta">Jo Malone</span>
-        <span class="sense-link-desc">Quietly woody, never strong, for I have no love of loud perfumes.</span>
+        <span class="sense-link-desc">Quietly woody, never strong, for no love of loud perfumes.</span>
       </li>
     </ul>
   </section>
