@@ -228,13 +228,13 @@ Quackery, magician, and priest. You cannot tell.
     <h4 class="sense-sub">Piano</h4>
     <ul class="sense-links">
       <li>
-        <a href="https://open.spotify.com/track/79oDe8deNyUCE6uLUNgZ3F" target="_blank" rel="noopener noreferrer"><span class="sense-link-title">Romance de Amor</span><span class="sense-link-desc">An anonymous Spanish romance built on one singing melody. Quiet, unhurried, and impossible to forget once heard.</span></a>
+        <a href="https://open.spotify.com/track/79oDe8deNyUCE6uLUNgZ3F" target="_blank" rel="noopener noreferrer"><span class="sense-link-title">Romance de Amor</span><span class="sense-link-desc">An anonymous Spanish romance.</span></a>
       </li>
       <li>
-        <a href="https://open.spotify.com/track/3FsQd7kl4pZ7yhRiKXLFaR" target="_blank" rel="noopener noreferrer"><span class="sense-link-title">The Phantom of the Opera</span><span class="sense-link-meta">Francesco Parrino, 2022</span><span class="sense-link-desc">Bright, dramatic, and all big melody, the music I love most. On solo piano it loses none of its grandeur.</span></a>
+        <a href="https://open.spotify.com/track/3FsQd7kl4pZ7yhRiKXLFaR" target="_blank" rel="noopener noreferrer"><span class="sense-link-title">The Phantom of the Opera</span><span class="sense-link-meta">Francesco Parrino, 2022</span><span class="sense-link-desc">Bright, dramatic, and all big melody.</span></a>
       </li>
       <li>
-        <a href="https://open.spotify.com/track/137TGad6xQ3rYuy97grrdM" target="_blank" rel="noopener noreferrer"><span class="sense-link-title">Toccata</span><span class="sense-link-meta">Karine Poghosyan, 2015</span><span class="sense-link-desc">The third piece I have chosen for the ABRSM Grade 8 piano examination. All drive and bright edges; it never sits still.</span></a>
+        <a href="https://open.spotify.com/track/137TGad6xQ3rYuy97grrdM" target="_blank" rel="noopener noreferrer"><span class="sense-link-title">Toccata</span><span class="sense-link-meta">Karine Poghosyan, 2015</span><span class="sense-link-desc">The third piece I have chosen for the ABRSM Grade 8 piano examination.</span></a>
       </li>
     </ul>
   </section>
@@ -244,14 +244,14 @@ Quackery, magician, and priest. You cannot tell.
     <ul class="sense-links">
       <li>
         <span class="sense-link-title">Palo Santo 14</span><span class="sense-link-meta">Le Labo</span>
-        <span class="sense-link-desc">Burned through long lovely nights of study. Cool and woody, it steadies my concentration and calms the mind.</span>
+        <span class="sense-link-desc">Burned through long lovely nights of study. Cool and woody.</span>
       </li>
     </ul>
     <h4 class="sense-sub">Perfume</h4>
     <ul class="sense-links">
       <li>
         <span class="sense-link-title">Wood Sage &amp; Sea Salt</span><span class="sense-link-meta">Jo Malone</span>
-        <span class="sense-link-desc">Quietly woody, never strong, for I have no love of loud perfumes. Relaxed, modest, steady. Earnest as a tuxedo, composed without needing to be noticed.</span>
+        <span class="sense-link-desc">Quietly woody, never strong, for I have no love of loud perfumes.</span>
       </li>
     </ul>
   </section>
@@ -267,18 +267,6 @@ Quackery, magician, and priest. You cannot tell.
       </li>
       <li>
         <span class="sense-link-title">Chocolate chip cookies</span><br /><span class="sense-link-note">Chip City</span>
-      </li>
-    </ul>
-    <h4 class="sense-sub">Alcohol</h4>
-    <ul class="sense-links">
-      <li>
-        <span class="sense-link-title">Margarita</span>
-      </li>
-      <li>
-        <span class="sense-link-title">Sex on the Beach</span>
-      </li>
-      <li>
-        <span class="sense-link-title">Apple martini</span> <span class="sense-link-note">(shaken, not stirred)</span>
       </li>
     </ul>
   </section>
