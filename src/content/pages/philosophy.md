@@ -263,9 +263,6 @@ Quackery, magician, and priest. You cannot tell.
         <span class="sense-link-title">Pistachio crepe cake</span><br /><span class="sense-link-note">Lady M</span>
       </li>
       <li>
-        <span class="sense-link-title">Amarena cherry and hazelnut</span><br /><span class="sense-link-note">Gelato</span>
-      </li>
-      <li>
         <span class="sense-link-title">Chocolate chip cookies</span><br /><span class="sense-link-note">Chip City</span>
       </li>
     </ul>
