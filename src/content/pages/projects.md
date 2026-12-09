@@ -22,12 +22,6 @@ How do you tell a useful signal from a convincing result? These projects approac
     <p><a href="https://github.com/Angelinaaa77/StockMarket-Projects/tree/main/garch_project">Read the GARCH study</a></p>
   </article>
   <article class="recruiter-resource">
-    <p class="resource-index">Factor models</p>
-    <h3>Fama French factor models</h3>
-    <p>Compared CAPM, Fama French, Carhart, and five factor models, then tested point in time S&amp;P 500 signals. The best new factor’s Sharpe fell from 0.93 in sample to 0.13 out of sample.</p>
-    <p><a href="https://github.com/Angelinaaa77/No-Free-Alpha/tree/main/fama_french_project">Read the Fama French project</a></p>
-  </article>
-  <article class="recruiter-resource">
     <p class="resource-index">Statistical arbitrage</p>
     <h3>Pairs trading with cointegration</h3>
     <p>Walk forward tested a cointegration strategy on S&amp;P 500 stocks. Net Sharpe was 0.08 in sample and −0.47 out of sample after costs.</p>
@@ -38,6 +32,12 @@ How do you tell a useful signal from a convincing result? These projects approac
     <h3>Gradient boosting for credit risk</h3>
     <p>Compared logistic regression, random forest, LightGBM, XGBoost, and CatBoost on Home Credit. A feature engineered blend reached 0.7976 AUC on a held out test set.</p>
     <p><a href="https://github.com/Angelinaaa77/No-Free-Alpha/tree/main/gradient_boosting_project">Read the gradient boosting project</a></p>
+  </article>
+  <article class="recruiter-resource">
+    <p class="resource-index">Factor models</p>
+    <h3>Fama French factor models</h3>
+    <p>Compared CAPM, Fama French, Carhart, and five factor models, then tested point in time S&amp;P 500 signals. The best new factor’s Sharpe fell from 0.93 in sample to 0.13 out of sample.</p>
+    <p><a href="https://github.com/Angelinaaa77/No-Free-Alpha/tree/main/fama_french_project">Read the Fama French project</a></p>
   </article>
 </div>
 
