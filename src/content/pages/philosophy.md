@@ -269,5 +269,11 @@ Quackery, magician, and priest. You cannot tell.
         <span class="sense-link-title">Chocolate chip cookies</span><br /><span class="sense-link-note">Chip City</span>
       </li>
     </ul>
+    <h4 class="sense-sub">Tea</h4>
+    <ul class="sense-links">
+      <li>
+        <span class="sense-link-title">Jasmine green tea</span>
+      </li>
+    </ul>
   </section>
 </div>
