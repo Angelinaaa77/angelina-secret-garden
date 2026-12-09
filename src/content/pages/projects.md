@@ -1,10 +1,10 @@
 ---
 title: 'Projects'
-description: 'Selected work by Angelina Huang in quantitative finance, machine learning, motion forecasting, and research prototypes.'
+description: 'Selected work by Angelina Huang in quantitative finance, machine learning, and motion forecasting.'
 updated: 2026-12-09
 ---
 
-How do you tell a useful signal from a convincing result? These projects approach that question through market models, motion forecasting, controlled learning experiments, and corporate disclosures.
+How do you tell a useful signal from a convincing result? These projects approach that question through market models, motion forecasting, and controlled learning experiments.
 
 ## Quant & Markets
 
@@ -74,16 +74,5 @@ How do you tell a useful signal from a convincing result? These projects approac
     <p>Watch how someone moves, then guess their next move. A group project with a live demo.</p>
     <p><a class="demo-key" href="https://jointcast-live-demo.vercel.app" aria-label="Open the Joint Motion Forecasting live demo">DEMO <span aria-hidden="true">↗</span></a></p>
     <p><a href="https://github.com/mahima129/mahima-bac-group">View the public repository</a></p>
-  </article>
-</div>
-
-## Research Prototypes
-
-<div class="recruiter-resources">
-  <article class="recruiter-resource">
-    <p class="resource-index">Financial text analysis</p>
-    <h3>HackMIT Greenwash Audit</h3>
-    <p>A detector for corporate green claims, like “carbon neutral”, that sound great but can’t be checked.</p>
-    <p><a href="https://github.com/Angelinaaa77/hackmit-greenwash-audit#readme">Read the prototype’s methodology</a></p>
   </article>
 </div>
